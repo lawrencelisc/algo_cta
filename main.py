@@ -3,9 +3,9 @@ import time
 from apscheduler.schedulers.background import BackgroundScheduler
 from apscheduler.triggers.cron import CronTrigger
 import ccxt
-from fetch_data import fetch_candles
-from strategy import compute_signal
-from execution import exec_algo_v2
+from dps.fetch_data import fetch_candles
+from dps.strategy import compute_signal
+from dps.execution import exec_algo_v2
 from config import ROLLING_WINDOW, LONG_THRESHOLD, SHORT_THRESHOLD, STRATEGY_TYPE, QUANTITY, SYMBOL, MIN_TICK, REFRESH_DIFF, API_CONFIG
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
