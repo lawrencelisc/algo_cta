@@ -12,6 +12,7 @@ def compute_signal(df_perp, df_spot, rolling_window, long_threshold, short_thres
     merged_df = pd.merge(df_perp, df_spot, on='t', suffixes=('_perp', '_spot'))
     merged_df['basis'] = merged_df['c_perp'] / merged_df['c_spot'] - 1
     merged_df['basis'] = merged_df['basis'].ffill()
+    merged_df = merged_df[:-1]
     df = merged_df[['t', 'c_perp', 'basis']].copy()
     df.rename(columns={'c_perp': 'c', 'basis': 'premium'}, inplace=True)
     df['ma_premium'] = df['premium'].rolling(window=rolling_window).mean()
