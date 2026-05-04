@@ -1,5 +1,0 @@
-hyperliquid:
-  api_key: YOUR_API_KEY
-  secret: YOUR_SECRET
-  wallet_address: YOUR_WALLET_ADDRESS
-  private_key: YOUR_PRIVATE_KEY

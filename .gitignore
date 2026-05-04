@@ -3,8 +3,12 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Config Python File
-./config.py
+# Secrets and live state
+config.yaml
+state.json
+state.json.tmp
+state.json.bak
+live_bot.log
 
 # C extensions
 *.so

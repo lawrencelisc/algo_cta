@@ -1,0 +1,16 @@
+[Unit]
+Description=algo cta hl - Bybit Quant Bot (LIVE / main.py)
+After=network.target
+
+[Service]
+Type=simple
+Environment=SSL_CERT_FILE=/usr/local/app/algo_cta/venv/lib/python3.12/site-packages/certifi/cacert.pem
+Environment=PYTHONUNBUFFERED=1
+WorkingDirectory=/usr/local/app/algo_cta
+ExecStart=/usr/local/app/algo_cta/venv/bin/python3.12 -u main.py
+Restart=always
+RestartSec=10
+User=root
+
+[Install]
+WantedBy=multi-user.target
