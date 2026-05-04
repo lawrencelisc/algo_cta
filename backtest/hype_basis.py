@@ -1,11 +1,19 @@
+import sys
+
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
 
-fr_df = pd.read_csv(fr'C:\Users\user\ErnieQT-Private\cptt\lesson6\HYPE_hyperliquid_funding.csv')
-perp_df = pd.read_csv(fr'C:\Users\user\ErnieQT-Private\cptt\lesson6\HYPE_1h_full.csv')
-spot_df = pd.read_csv(fr'C:\Users\user\ErnieQT-Private\cptt\lesson6\@107_1h_full.csv')
+pd.set_option('display.max_rows', None)
+pd.set_option('display.max_columns', None)
+pd.set_option('display.width', None)
+
+
+#fr_df = pd.read_csv("Users/lawrence/Desktop/MyPython_ErnestYuen/cta_hl/backtest/HYPE_hyperliquid_funding.csv")
+perp_df = pd.read_csv(fr'HYPE_1h_full.csv')
+spot_df = pd.read_csv(fr'@107_1h_full.csv')
+
 
 # spot_df.tail()
 # perp_df.tail()
